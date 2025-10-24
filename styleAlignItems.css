@@ -1,0 +1,27 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}
+.item {
+    width: 250px;
+    /* height: 100px; */
+    background-color: tomato;
+    color: white;
+    margin: 10px;
+}
+.itemTeste {
+    font-size: 88px;
+    width: 250px;
+    background-color: tomato;
+    color: white;
+    margin: 10px;
+}

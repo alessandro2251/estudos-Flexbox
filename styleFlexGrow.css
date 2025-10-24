@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: black;
+}
+.item {
+    width: 250px;
+    height: 100px;
+    margin: 5px;
+    background-color: tomato;
+}
+.flexGrow0{
+    flex-grow: 0; /*deixa o espaço sobrando*/
+}
+.flexGrow1{
+    flex-grow: 1; /*Faz o item ocupar o espaço restante, dividindo o tamanho igualmente pelos itens caso todos sejam atribuidos valor 1*/
+}
+.flexGrow2{
+    flex-grow: 2; /*caso atribuido valor 2, o item vai ter 2x o tamanho do item flexgrow1*/
+}
+.flexGrow3{
+    flex-grow: 3; /*caso atribuido valor 3, o item vai ter 3x o tamanho do item flexgrow1*/
+}

@@ -1,0 +1,32 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html, body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    height: 100%;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    /* min-height: 50px; */
+    background-color: black;
+}
+.item {
+    flex-grow: 1;
+    flex-basis: 200px;
+    flex-shrink: 1; /* flex-shrink: 1; É o responsável por fazer a div caber dentro do container. Este é o valor padrão. Se o valor for = 0 as divs não irão diminuir */
+    min-height: 50px;
+    color: white;
+    margin: 5px;
+    background-color: tomato;
+}
+.flexShrink2 {
+    flex-shrink: 2; /*vai diminuir o valor 2x mais do que o flex shrink = 1*/
+}

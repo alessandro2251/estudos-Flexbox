@@ -1,0 +1,13 @@
+.container {
+    max-width: 380px;
+    min-height: 20px;
+    display: flex;
+    border: 2px solid black;
+    flex-flow: row wrap-reverse;
+}
+.container div {
+    font-size: 1.5em;
+    text-align: center;
+    background: tomato;
+    margin: 5px;
+}

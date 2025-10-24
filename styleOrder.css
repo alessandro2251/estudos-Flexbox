@@ -1,0 +1,37 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    display: flex;
+    background-color: black;
+}
+.number {
+    flex-grow: 1;
+    flex-basis: 300px;
+    margin: 5px;
+    color: white;
+    background-color: tomato;
+    text-align: center;
+}
+.order0 {
+    order: 0;    /* order: 0; Valor padrão, seguirá a ordem indicada no html*/
+}
+.order1 {
+    order: -1;   /*o flexbox pede para que se utilize números negativos, quanto "maior" o número, maior a prioridade*/
+}
+.order2 {
+    order: -2;   /*QUARTA MAIOR PRIORIDADE ENTRE OS EXEMPLOS*/
+}
+.order3 {
+    order: -3;   /*TERCEIRA MAIOR PRIORIDADE ENTRE OS EXEMPLOS*/
+}
+.order4 {
+    order: -4;   /*SEGUNDA MAIOR PRIORIDADE ENTRE OS EXEMPLOS*/
+}
+.order5 {
+    order: -5;   /*MAIOR PRIORIDADE ENTRE OS EXEMPLOS*/
+
+}
